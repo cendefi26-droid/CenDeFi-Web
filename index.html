@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="CenDeFi — AI-powered finance layer inside chat apps. Manage crypto, local currency & more." />
+  <meta name="keywords" content="CenDeFi, crypto, fintech, AI wallet, Ghana, mobile money, Telegram wallet" />
+  <meta name="author" content="CenDeFi" />
+  <meta property="og:title" content="CenDeFi — AI Smart Finance Layer" />
+  <meta property="og:description" content="Send crypto & local currencies in chat with AI security." />
+  <meta property="og:image" content="images/og-image.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cendefi.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>CenDeFi — The AI Smart Finance Layer in Chat</title>
+
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --cendefi-blue: #4A7BFF;
+      --cendefi-violet: #9C6BFF;
+      --cendefi-orange: #FF8E6E;
+      --bg: #0B0C10;
+      --muted: #A0A3B1;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(74,123,255,0.06), transparent),
+                  radial-gradient(900px 400px at 90% 90%, rgba(156,107,255,0.04), transparent),
+                  var(--bg);
+    }
+    .gradient-outline {
+      background: linear-gradient(135deg, var(--cendefi-blue), var(--cendefi-violet), var(--cendefi-orange));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="text-white antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-[#0B0C10]/80 border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <img
+            src="images/photo_2025-11-19_03-14-07-removebg-preview.png"
+            alt="CenDeFi Logo"
+            class="rounded-2xl shadow-2xl w-[100px] md:w-[130px] lg:w-[180px] border border-white/10 hover:scale-105 transition-transform duration-500"
+        />
+      </div>
+
+      <nav class="hidden md:flex gap-6 items-center text-sm text-[--muted]">
+        <a href="#how" class="hover:text-white transition">How it works</a>
+        <a href="#features" class="hover:text-white transition">Features</a>
+        <a href="whitepaper.html" class="hover:text-white transition">Whitepaper</a>
+        <a href="#waitlist" class="hover:text-white transition">Join Beta</a>
+        <a href="https://t.me/" target="_blank" class="inline-block ml-2 px-4 py-2 rounded-2xl bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] text-black font-semibold">
+          Join Telegram
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main class="max-w-6xl mx-auto px-6 pb-16">
+    <section class="grid md:grid-cols-2 gap-12 items-center pt-12">
+      <!-- Left -->
+      <div data-aos="fade-right">
+        <h1 class="text-4xl md:text-5xl font-[Space Grotesk] leading-tight mb-4 gradient-outline">Bank. Chat. Pay.</h1>
+        <p class="text-lg text-[--muted] max-w-xl mb-6">
+          CenDeFi brings an AI-powered finance layer directly into the chat apps people already use. 
+          Manage money, send crypto or local currency, and ask intelligent questions — no extra apps required.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#waitlist" class="inline-flex items-center gap-3 px-6 py-3 rounded-2xl text-sm font-semibold shadow-lg bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] text-black hover:scale-105 transform transition">
+            Join the Waitlist
+          </a>
+          <a href="#how" class="inline-flex items-center gap-3 px-5 py-3 rounded-2xl text-sm border border-white/6 text-[--muted] hover:text-white transition">
+            Learn how it works
+          </a>
+        </div>
+      </div>
+
+      <!-- Right (Card Image) -->
+      <div class="flex justify-center md:justify-end" data-aos="fade-left">
+        <div class="relative">
+          <img
+            src="images/photo_2025-11-19_03-07-23.jpg"
+            alt="CenDeFi Card"
+            class="rounded-2xl shadow-2xl w-[420px] md:w-[480px] lg:w-[540px] border border-white/10 hover:scale-105 transition-transform duration-500"
+          />
+          <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-[#9C6BFF22] to-[#FF8E6E22] rounded-2xl pointer-events-none"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="mt-20" data-aos="fade-up">
+      <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-[rgba(255,255,255,0.02)] border border-white/4">
+          <h3 class="font-semibold text-white mb-2">Chat to Transact</h3>
+          <p class="text-[--muted] text-sm">
+            Send or request crypto or fiat directly from chat using simple natural language commands.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-[rgba(255,255,255,0.02)] border border-white/4">
+          <h3 class="font-semibold text-white mb-2">Cen AI Assistant</h3>
+          <p class="text-[--muted] text-sm">
+            Your personal AI financial guide — provides explanations, warnings, and recommendations.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-[rgba(255,255,255,0.02)] border border-white/4">
+          <h3 class="font-semibold text-white mb-2">Crypto & Fiat Support</h3>
+          <p class="text-[--muted] text-sm">
+            Designed for both on-chain assets and local payments (mobile money & bank transfers coming soon).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="mt-20" data-aos="fade-up">
+      <div class="max-w-4xl mx-auto bg-[rgba(255,255,255,0.02)] p-8 rounded-2xl border border-white/6">
+        <h2 class="text-2xl font-semibold mb-4">How CenDeFi works</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="p-4">
+            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-4">1</div>
+            <h4 class="font-semibold mb-2">Start the Chat</h4>
+            <p class="text-[--muted] text-sm">Join the Telegram bot or WhatsApp bot to begin. No apps or downloads needed.</p>
+          </div>
+          <div class="p-4">
+            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-4">2</div>
+            <h4 class="font-semibold mb-2">Create Wallet</h4>
+            <p class="text-[--muted] text-sm">CenDeFi creates a secure, encrypted wallet you fully control.</p>
+          </div>
+          <div class="p-4">
+            <div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-4">3</div>
+            <h4 class="font-semibold mb-2">Transact & Ask</h4>
+            <p class="text-[--muted] text-sm">
+              Send, receive, convert or ask AI for financial help — all inside chat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="mt-20 max-w-4xl mx-auto bg-[rgba(255,255,255,0.02)] p-8 rounded-2xl border border-white/6" data-aos="fade-up">
+      <h3 class="text-2xl font-semibold mb-4">Development Progress</h3>
+      <p class="text-[--muted] mb-6">We’re building CenDeFi in the open. Follow our progress below:</p>
+
+      <div class="space-y-4">
+        <div>
+          <div class="flex justify-between mb-1 text-sm"><span>Cen AI Assistant</span><span>85%</span></div>
+          <div class="w-full bg-white/5 rounded-full h-2.5">
+            <div class="bg-gradient-to-r from-[#4A7BFF] to-[#9C6BFF] h-2.5 rounded-full" style="width:85%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 text-sm"><span>Telegram Integration</span><span>70%</span></div>
+          <div class="w-full bg-white/5 rounded-full h-2.5">
+            <div class="bg-gradient-to-r from-[#9C6BFF] to-[#FF8E6E] h-2.5 rounded-full" style="width:70%"></div>
+          </div>
+        </div>
+        <div>
+          <div class="flex justify-between mb-1 text-sm"><span>Web Dashboard & Waitlist</span><span>95%</span></div>
+          <div class="w-full bg-white/5 rounded-full h-2.5">
+            <div class="bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] h-2.5 rounded-full" style="width:95%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAITLIST -->
+    <section id="waitlist" class="mt-20" data-aos="fade-up">
+      <div class="max-w-3xl mx-auto bg-gradient-to-r from-[#0b0c10]/50 to-[#0b0c10]/40 rounded-2xl p-8 border border-white/6">
+        <h3 class="text-xl font-semibold">Be among the first to try CenDeFi</h3>
+        <p class="text-[--muted] mt-2 mb-6">
+          Join our early access list and get exclusive beta invites + early rewards.
+        </p>
+
+        <form id="waitlistForm" class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input required name="name" placeholder="Full name" class="md:col-span-1 px-4 py-3 rounded-xl bg-[#0f1114] border border-white/6 focus:outline-none" />
+          <input required name="email" type="email" placeholder="Email address" class="md:col-span-1 px-4 py-3 rounded-xl bg-[#0f1114] border border-white/6 focus:outline-none" />
+          <input required name="telegram" placeholder="Telegram username (e.g. @you)" class="md:col-span-1 px-4 py-3 rounded-xl bg-[#0f1114] border border-white/6 focus:outline-none" />
+
+          <div class="md:col-span-3 flex items-center gap-3 mt-2">
+            <button type="submit" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] text-black font-semibold">
+              Join Waitlist
+            </button>
+            <div id="waitMsg"></div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- WHITEPAPER PREVIEW -->
+<section id="whitepaper" class="mt-20 max-w-4xl mx-auto" data-aos="fade-up">
+  <div class="bg-[rgba(255,255,255,0.03)] p-10 rounded-2xl border border-white/10">
+    <h2 class="text-2xl font-semibold mb-3">CenDeFi Whitepaper</h2>
+    <p class="text-[--muted] mb-6">
+      Explore the vision, architecture, AI system design, wallet flow, and roadmap behind the CenDeFi ecosystem.
+    </p>
+
+    <div class="flex flex-wrap gap-4">
+      <a href="whitepaper.html"
+        class="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] text-black font-semibold hover:scale-105 transition">
+        View Whitepaper
+      </a>
+
+      <a href="cendefi-whitepaper.pdf"
+        class="inline-flex items-center gap-3 px-6 py-3 rounded-2xl border border-white/10 text-[--muted] hover:text-white transition">
+        Download PDF
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- FOOTER -->
+    <footer class="mt-20 border-t border-white/6 py-8" data-aos="fade-up">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <div class="font-semibold">CenDeFi</div>
+          <div class="text-xs text-[--muted]">© 2025 — The AI Smart Finance Layer for Everyone</div>
+        </div>
+        <div class="flex items-center gap-4 text-[--muted]">
+          <a href="https://t.me/" target="_blank" class="hover:text-white">Telegram</a>
+          <a href="#" class="hover:text-white">Discord</a>
+          <a href="#" class="hover:text-white">Twitter</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbxexDJ1qejk6ReyQuRUk5lA4C7BBtptgVxOrs2LJ7DxvY4zp8PdVGQWgkEjwNc2RYANYA/exec"; 
+const form = document.getElementById('waitlistForm');
+const message = document.getElementById('waitMsg');
+
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  message.textContent = "Submitting...";
+
+  const formData = new FormData(form);
+
+  try {
+    const res = await fetch(scriptURL, {
+      method: "POST",
+      body: formData
+    });
+
+    if (res.ok) {
+      message.textContent = "🎉 You’re on the waitlist!";
+      form.reset();
+    } else {
+      message.textContent = "❌ Something went wrong.";
+    }
+
+  } catch (error) {
+    message.textContent = "❌ Network error. Try again.";
+  }
+});
+
+    // Glow Cursor Effect
+    const glow = document.createElement('div');
+    glow.style.position = 'fixed';
+    glow.style.width = '220px';
+    glow.style.height = '220px';
+    glow.style.borderRadius = '50%';
+    glow.style.pointerEvents = 'none';
+    glow.style.background = 'radial-gradient(circle, rgba(156,107,255,0.15), transparent 70%)';
+    glow.style.zIndex = '0';
+    document.body.appendChild(glow);
+    document.addEventListener('mousemove', e=>{
+      glow.style.left = e.clientX - 110 + 'px';
+      glow.style.top = e.clientY - 110 + 'px';
+    });
+  </script>
+</body>
+</html>
