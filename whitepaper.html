@@ -5,235 +5,217 @@
   <title>CenDeFi Whitepaper</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+  <!-- Tailwind -->
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
 
   <style>
+    * {
+      backface-visibility: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
     body {
-      background: #0B0C10;
-      color: #fff;
-      font-family: "Inter", sans-serif;
+      background: #0b0c10;
+      color: #ffffff;
+      font-family: Inter, system-ui, sans-serif;
       overflow-x: hidden;
     }
+
     .gradient-text {
       background: linear-gradient(135deg, #4A7BFF, #9C6BFF, #FF8E6E);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
+
     .section-box {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 1.2rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 1.25rem;
       padding: 2rem;
     }
-    .fade {
-      opacity: 0.7;
+
+    /* ===== LIGHT MODE ===== */
+    html.light body {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+
+    html.light header {
+      background: rgba(255,255,255,0.9);
+      border-color: #e5e7eb;
+    }
+
+    html.light .section-box {
+      background: #ffffff;
+      border-color: #e5e7eb;
+    }
+
+    html.light .text-white {
+      color: #0f172a !important;
+    }
+
+    html.light .text-white\/70,
+    html.light .text-white\/60 {
+      color: #475569 !important;
     }
   </style>
 </head>
 
 <body>
 
-  <!-- HEADER -->
-  <header class="p-6 border-b border-white/10 backdrop-blur-md sticky top-0">
-    <div class="max-w-6xl mx-auto flex items-center justify-between">
-      <a href="index.html" class="text-lg font-bold gradient-text">← Back to Website</a>
+<!-- ================= HEADER ================= -->
+<header class="sticky top-0 z-50 backdrop-blur-lg bg-black/40 border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+    <a href="index.html" class="font-semibold gradient-text">
+      ← Back to Website
+    </a>
+
+    <div class="flex items-center gap-4">
       <a href="cendefi-whitepaper.pdf"
-         class="px-5 py-2 rounded-xl bg-gradient-to-r from-[#4A7BFF] via-[#9C6BFF] to-[#FF8E6E] text-black font-semibold">
+         class="px-5 py-2 rounded-xl bg-gradient-to-r from-blue-500 via-purple-500 to-orange-400
+                text-black font-semibold hover:scale-105 transition">
         Download PDF
       </a>
+
+      <button id="themeToggle"
+        class="px-3 py-2 rounded-xl border border-white/10 text-sm hover:bg-white/10 transition">
+        ☀️
+      </button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main class="max-w-4xl mx-auto px-6 py-12">
+<!-- ================= MAIN ================= -->
+<main class="max-w-4xl mx-auto px-6 py-16">
 
-    <!-- TITLE -->
-    <section data-aos="fade-up">
-      <h1 class="text-4xl md:text-5xl font-bold gradient-text">CenDeFi Whitepaper</h1>
-      <p class="text-[--muted] mt-3 mb-8 fade">
-        AI-Assisted Multi-Chain Crypto Wallet Inside Messaging Apps  
-        Version 0.9 — 2025
-      </p>
-    </section>
+  <!-- TITLE -->
+  <section data-aos="fade-up" class="mb-12">
+    <h1 class="text-4xl md:text-5xl font-bold gradient-text mb-4">
+      CenDeFi Whitepaper
+    </h1>
+    <p class="text-white/70 max-w-2xl">
+      AI-Assisted Multi-Chain Crypto Wallet Inside Messaging Apps<br>
+      Version 0.9 — 2025
+    </p>
+  </section>
 
-    <!-- ABSTRACT -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">Abstract</h2>
-      <p class="fade leading-relaxed">
-        CenDeFi is a multi-chain, AI-powered, non-custodial crypto wallet built directly into messaging apps such as
-        Telegram and WhatsApp. It allows users to manage digital assets without downloading apps,
-        storing seed phrases, or interacting with complex blockchain tools.
-        <br><br>
-        The system combines:
-        <br>— Secure on-device wallet generation  
-        <br>— Encrypted private-key storage  
-        <br>— Multi-chain support (EVM + TON)  
-        <br>— AI intent verification  
-        <br>— User-friendly chat-based interface  
-        <br><br>
-        CenDeFi enables fast, human-readable crypto transfers using usernames instead of wallet addresses,
-        backed by a strong PIN security layer and smart anti-fraud mechanisms.
-      </p>
-    </section>
+  <!-- ABSTRACT -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">Abstract</h2>
+    <p class="text-white/70 leading-relaxed">
+      CenDeFi is a multi-chain, AI-powered, non-custodial crypto wallet built directly into messaging apps
+      such as Telegram and WhatsApp. It allows users to manage digital assets without downloading apps,
+      storing seed phrases, or interacting with complex blockchain tools.
+      <br><br>
+      The system combines secure wallet generation, encrypted key storage,
+      EVM + TON support, AI intent verification, and username-based transfers
+      to make crypto usable for everyone.
+    </p>
+  </section>
 
-    <!-- PROBLEM -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">1. The Problem</h2>
-      <p class="fade leading-relaxed">
-        Cryptocurrency remains difficult for mass adoption due to:
-      </p>
+  <!-- PROBLEM -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">1. The Problem</h2>
+    <ul class="list-disc ml-6 space-y-2 text-white/70">
+      <li>Fear of losing seed phrases</li>
+      <li>Complex wallet UX</li>
+      <li>Long, error-prone addresses</li>
+      <li>Confusing swaps & bridges</li>
+      <li>Lack of transaction safety</li>
+      <li>Too many apps and tools</li>
+    </ul>
+  </section>
 
-      <ul class="list-disc ml-6 mt-3 space-y-2 fade">
-        <li>Users fear losing seed phrases.</li>
-        <li>Wallet apps are too technical for beginners.</li>
-        <li>Copying long wallet addresses leads to mistakes.</li>
-        <li>Swapping or bridging assets across chains is confusing.</li>
-        <li>Verifying safe transactions is hard without experience.</li>
-        <li>Most tools require switching apps or using browser extensions.</li>
-      </ul>
+  <!-- SOLUTION -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">2. The CenDeFi Solution</h2>
+    <ul class="list-disc ml-6 space-y-2 text-white/70">
+      <li>Chat-native crypto wallet</li>
+      <li>AI transaction intent verification</li>
+      <li>Multi-chain support (EVM + TON)</li>
+      <li>PIN-protected actions</li>
+      <li>Encrypted non-custodial keys</li>
+      <li>Username-based transfers</li>
+    </ul>
+  </section>
 
-      <p class="fade leading-relaxed mt-4">
-        CenDeFi solves these barriers by placing the entire wallet experience inside the apps people already use daily.
-      </p>
-    </section>
+  <!-- ARCHITECTURE -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">3. System Architecture</h2>
 
-    <!-- SOLUTION -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">2. The CenDeFi Solution</h2>
+    <pre class="bg-black/30 p-4 rounded-xl text-sm text-white/70 overflow-x-auto">
+User → Telegram Bot
+     → CenDeFi Engine (Node.js)
+     → MongoDB (Encrypted)
+     → EVM RPCs (Alchemy, Infura)
+     → TON RPCs
+    </pre>
+  </section>
 
-      <ul class="list-disc ml-6 space-y-3 fade">
-        <li><b>Chat-Native Wallet</b> — All actions happen through simple messages.</li>
-        <li><b>AI Transaction Assistant</b> — Prevents mistakes and ensures intent verification.</li>
-        <li><b>Multi-Chain Support</b> — Polygon, Ethereum, BNB Chain, Base, and TON.</li>
-        <li><b>On-Chain, Non-Custodial</b> — Users truly own their funds.</li>
-        <li><b>PIN Security Layer</b> — Protects users even if their chat account is compromised.</li>
-        <li><b>Encrypted Private Keys</b> — Securely stored using AES-256.</li>
-        <li><b>Send via Username</b> — Eliminates address mistakes entirely.</li>
-      </ul>
-    </section>
+  <!-- MULTI-CHAIN -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">4. Multi-Chain Support</h2>
+    <ul class="list-disc ml-6 space-y-2 text-white/70">
+      <li>Ethereum</li>
+      <li>Polygon</li>
+      <li>BNB Chain</li>
+      <li>Base</li>
+      <li>TON (Jettons)</li>
+    </ul>
+  </section>
 
-    <!-- ARCHITECTURE -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">3. System Architecture</h2>
+  <!-- SECURITY -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">5. Security Model</h2>
+    <ul class="list-disc ml-6 space-y-2 text-white/70">
+      <li>AES-256 encrypted private keys</li>
+      <li>User-defined PIN protection</li>
+      <li>Auto-lock after failed attempts</li>
+      <li>AI fraud detection layer</li>
+    </ul>
+  </section>
 
-      <p class="fade leading-relaxed mb-4">
-        CenDeFi uses a hybrid on-chain + backend logic system:
-      </p>
+  <!-- ROADMAP -->
+  <section class="section-box mb-10" data-aos="fade-up">
+    <h2 class="text-2xl font-semibold mb-4">6. Roadmap</h2>
+    <ol class="list-decimal ml-6 space-y-2 text-white/70">
+      <li>Wallet + AI Core</li>
+      <li>Swaps & Bridges</li>
+      <li>TON ↔ EVM bridge</li>
+      <li>NFC Card</li>
+      <li>Mobile Lite App</li>
+    </ol>
+  </section>
 
-      <pre class="bg-black/30 p-4 rounded-xl text-sm fade overflow-x-auto">
-User → Telegram Bot → CenDeFi Engine (Node.js)
-                     → MongoDB (Encrypted keys + history)
-                     → EVM RPC Providers (Alchemy, Infura, QuickNode)
-                     → TON RPC (TonCenter / TonAPI)
-      </pre>
+  <!-- FOOTER NOTE -->
+  <section class="text-center py-10 text-white/60" data-aos="fade-up">
+    CenDeFi — The AI-Driven Multi-Chain Wallet
+  </section>
 
-      <h3 class="text-xl font-semibold mt-6">Key Components</h3>
+</main>
 
-      <ul class="list-disc ml-6 space-y-2 fade mt-2">
-        <li><b>Wallet Engine:</b> Generates EVM & TON wallets per user.</li>
-        <li><b>Encryption Module:</b> AES-256-CTR encrypted private keys.</li>
-        <li><b>Transaction Engine:</b> Builds, signs, sends on-chain txs.</li>
-        <li><b>AI Layer:</b> Large Language Model for intent verification.</li>
-        <li><b>PIN Firewall:</b> Locks interactions until the correct PIN is entered.</li>
-        <li><b>Token Scanner:</b> Detects common ERC-20 + Jettons automatically.</li>
-      </ul>
-    </section>
+<!-- SCRIPTS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
 
-    <!-- MULTI-CHAIN -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">4. Multi-Chain Integration</h2>
+  const toggle = document.getElementById("themeToggle");
+  const root = document.documentElement;
 
-      <p class="fade mb-4">CenDeFi currently supports:</p>
+  toggle.addEventListener("click", () => {
+    root.classList.toggle("light");
+    toggle.textContent = root.classList.contains("light") ? "🌙" : "☀️";
+    localStorage.setItem("theme", root.classList.contains("light") ? "light" : "dark");
+  });
 
-      <ul class="list-disc ml-6 space-y-2 fade">
-        <li><b>Polygon</b> — MATIC + ERC-20</li>
-        <li><b>BNB Chain</b> — BNB + BEP-20</li>
-        <li><b>Base</b> — ETH + ERC-20</li>
-        <li><b>Ethereum</b> — ETH + ERC-20</li>
-        <li><b>TON</b> — TON + Jettons (USDT, USDC)</li>
-      </ul>
-
-      <p class="fade mt-4">
-        Multi-chain actions like send, balance, token scan, and history are unified through a single interface.
-      </p>
-    </section>
-
-    <!-- SECURITY -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">5. Security Model</h2>
-
-      <h3 class="text-lg font-semibold mt-4">5.1 Private Key Security</h3>
-      <p class="fade">Keys are generated server-side and encrypted immediately with AES-256-CTR.</p>
-
-      <h3 class="text-lg font-semibold mt-4">5.2 PIN Protection</h3>
-      <ul class="list-disc ml-6 fade space-y-1">
-        <li>PIN required for all sensitive actions</li>
-        <li>Auto-lockout after 5 failed attempts</li>
-        <li>PIN never stored in plaintext</li>
-      </ul>
-
-      <h3 class="text-lg font-semibold mt-4">5.3 AI Safety</h3>
-      <p class="fade">
-        The AI verifies user intent (e.g., “are you sure you want to send 1 ETH to @X?”)
-        and warns users of suspicious behavior.
-      </p>
-    </section>
-
-    <!-- SEND VIA USERNAME -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">6. Username-Based Transfers</h2>
-      <p class="fade">
-        CenDeFi maps Telegram usernames to blockchain wallets, enabling frictionless transfers
-        without needing to copy long on-chain addresses.
-      </p>
-    </section>
-
-    <!-- TOKEN SCANNING -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">7. Token & Jetton Detection</h2>
-      <p class="fade">
-        The wallet auto-scans user balances to detect common assets:
-      </p>
-
-      <ul class="list-disc ml-6 fade mt-3 space-y-1">
-        <li>ERC-20 tokens (USDT, USDC, etc.)</li>
-        <li>TON Jettons (USDT, USDC)</li>
-      </ul>
-    </section>
-
-    <!-- ROADMAP -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">8. Roadmap</h2>
-
-      <ol class="list-decimal ml-6 fade space-y-2">
-        <li><b>Phase 1:</b> Multi-chain wallet + AI core (Completed)</li>
-        <li><b>Phase 2:</b> Swaps, bridging, advanced token routing</li>
-        <li><b>Phase 3:</b> TON ↔ EVM bridge integration</li>
-        <li><b>Phase 4:</b> CenDeFi NFC Card (CenCard)</li>
-        <li><b>Phase 5:</b> Mobile Lite App + Web Dashboard</li>
-        <li><b>Phase 6:</b> Staking pools & reward incentives</li>
-      </ol>
-    </section>
-
-    <!-- LEGAL -->
-    <section class="section-box mb-10" data-aos="fade-up">
-      <h2 class="text-2xl font-semibold mb-3">9. Legal & Compliance</h2>
-      <p class="fade">
-        CenDeFi is a non-custodial wallet.  
-        Users retain full control over their keys and funds at all times.
-        CenDeFi never stores, holds, or manages user funds.
-      </p>
-    </section>
-
-    <!-- END -->
-    <section class="text-center py-10 fade" data-aos="fade-up">
-      <p>CenDeFi — The AI-Driven Multi-Chain Wallet for Everyone.</p>
-    </section>
-
-  </main>
-
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>AOS.init({ duration: 800, once: true });</script>
+  if (localStorage.getItem("theme") === "light") {
+    root.classList.add("light");
+    toggle.textContent = "🌙";
+  }
+</script>
 
 </body>
 </html>
